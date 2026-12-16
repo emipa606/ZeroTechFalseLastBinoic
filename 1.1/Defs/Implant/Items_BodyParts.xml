@@ -17,8 +17,8 @@
   <ThingDef ParentName="BodyPartLingFPSBase">
     <defName>LingFPS_Blank</defName>
     <label>plain white Module</label>
-    <description>人为什么需要那么多无聊的能力,只要把基础的能力无限的增强,还有什么是得不到的呢?
-	可以拆解以获得一个素白仿生模组,可以安装在人体提供一定的加成.</description>
+    <description>Why do people need so many useless abilities? If we just infinitely enhance the basic abilities, what is there left that we can’t achieve?
+  Can be disassembled to obtain a plain white bionic module, which can be installed in the human body to provide certain bonuses.</description>
     <descriptionHyperlinks>
       <ThingDef>LingFPS_Blank_I</ThingDef>
       <ThingDef>LingFPS_Blank_II</ThingDef>
@@ -57,8 +57,8 @@
   <ThingDef ParentName="BodyPartLingFPSBase">
     <defName>LingFPS_Blood</defName>
     <label>red blood Module</label>
-    <description>人为什么需要那么多无聊的能力,只要把基础的能力无限的增强,还有什么是得不到的呢?
-	可以拆解以获得一个素白仿生模组,可以安装在人体提供一定的加成.</description>
+    <description>Why do people need so many useless abilities? If we just infinitely enhance the basic abilities, what is there left that we can’t achieve?
+  Can be disassembled to obtain a plain white bionic module, which can be installed in the human body to provide certain bonuses.</description>
     <descriptionHyperlinks>
       <ThingDef>LingFPS_Blood_I</ThingDef>
       <ThingDef>LingFPS_Blood_II</ThingDef>
@@ -97,8 +97,8 @@
   <ThingDef ParentName="BodyPartLingFPSBase">
     <defName>LingFPS_Turtle</defName>
     <label>dark bone Module</label>
-    <description>人为什么需要那么多无聊的能力,只要把基础的能力无限的增强,还有什么是得不到的呢?
-	可以拆解以获得一个素白仿生模组,可以安装在人体提供一定的加成.</description>
+    <description>Why do people need so many useless abilities? If we just infinitely enhance the basic abilities, what is there left that we can’t achieve?
+  Can be disassembled to obtain a plain white bionic module, which can be installed in the human body to provide certain bonuses.</description>
     <descriptionHyperlinks>
       <ThingDef>LingFPS_Turtle_I</ThingDef>
       <ThingDef>LingFPS_Turtle_II</ThingDef>

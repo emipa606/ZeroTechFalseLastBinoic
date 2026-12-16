@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <LingFPS_Blank.label>素白仿生模组</LingFPS_Blank.label>
   <LingFPS_Blank.description>一个素白仿生模组,可以拆分成可安装形态,安装后会随着时间变强.</LingFPS_Blank.description>
@@ -33,4 +33,5 @@
   <!-- EN: A dark bone bionic that records Skeleton,Can be installed on the human body to provide certain capabilities for the human body. -->
   <!-- EN: dark bone Module(Organ) -->
   <!-- EN: A dark bone bionic that records Organ,Can be installed on the human body to provide certain capabilities for the human body. -->
+  <!-- EN: Why do people need so many useless abilities? If we just infinitely enhance the basic abilities, what is there left that we can’t achieve?\n  Can be disassembled to obtain a plain white bionic module, which can be installed in the human body to provide certain bonuses. -->
 </LanguageData>
